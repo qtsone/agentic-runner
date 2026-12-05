@@ -14,7 +14,7 @@ dependencies = [
   # Imported directly by `registration.py` (the Ed25519 identity that signs every
   # heartbeat); already present transitively through pyjwt[crypto], declared because
   # we import it.
-  "cryptography>=50,<51",
+  "cryptography>=51,<52",
   # A Listener's pattern runs on text any Slack sender writes: RE2 matches in linear time,
   # where Python's backtracking `re` lets one message pin the Runner (QTS-2392).
   "google-re2>=1.1,<2.0",
