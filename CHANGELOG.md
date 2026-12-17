@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+# [4.7.0](https://github.com/qtsone/agentic-runner/compare/v4.6.4...v4.7.0) (2026-12-17)
+
+
+### Features
+
+* **contracts:** a triage turn reports the tokens it spent against its reserve (QTS-2462) ([23db1b6](https://github.com/qtsone/agentic-runner/commit/23db1b68ea4b7c187abe1aa71ac7e70b265df4c7))
+
 ## [4.6.4](https://github.com/qtsone/agentic-runner/compare/v4.6.3...v4.6.4) (2026-11-08)
 
 
